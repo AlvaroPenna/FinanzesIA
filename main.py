@@ -52,7 +52,7 @@ Redacta un correo breve, claro y directo para hoy con:
 Usa formato texto limpio con guiones, sin exceso de adorno.
 """
 
-modelos_a_probar = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+modelos_a_probar = ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.0-flash"]
 cuerpo_correo = None
 
 for modelo in modelos_a_probar:
